@@ -8,7 +8,7 @@
 
 - 💬 Ask me about **Javascript, React js, TailwindCSS, SASS**
 
-- 📫 How to reach me **niloofarvalizadeh2@gmail.com**
+- 📫 How to reach me **niloofar.valizadeh.dev@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
