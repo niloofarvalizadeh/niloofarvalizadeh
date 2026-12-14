@@ -1,22 +1,53 @@
-<h1 align="center">Hi 👋, I'm Niloofar</h1>
-<h3 align="center">A passionate frontend developer who's exploring the latest web trends and technologies to stay ahead in the frontend world 🌍 </h3>
-<img src="https://user-images.githubusercontent.com/74038190/216654095-6f6772e4-e433-4bba-9164-1ca6f463ac3f.gif" width="350" align="right" alt="niloofar">
 
+<h1 align="center">Hi, I'm Niloofar Valizadeh</h1>
 
+<h3 align="center">Full-Stack Developer</h3>
 
-- 🌱 I’m currently learning **Next js, vue**
-
-- 💬 Ask me about **Javascript, React js, TailwindCSS, SASS**
-
-- 📫 How to reach me **niloofar.valizadeh.dev@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/niloofar valizadeh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="niloofar valizadeh" height="30" width="40" /></a>
+<p align="center">
+  Building modern web applications with a focus on clean code, maintainable architecture, and thoughtful user experiences.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+---
 
-<br></br>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=niloofarvalizadeh&" alt="niloofarvalizadeh" /></p>
+### About Me
+
+- Full-Stack Developer interested in building modern web applications.
+- Working across frontend development and backend integration.
+- Interested in software architecture, API development, and database management.
+- Always exploring new technologies and improving my engineering skills.
+
+### Tech Stack
+
+**Frontend**
+- JavaScript
+- React
+- Next.js
+- TypeScript
+- HTML5 & CSS3
+- Tailwind CSS
+
+**Backend**
+- Node.js
+- REST APIs
+- WebSocket
+
+**Database**
+- SQL
+- Relational Databases
+
+**Tools**
+- Git & GitHub
+- VS Code
+
+### Areas of Interest
+
+- Full-Stack Web Development
+- Backend Architecture
+- API Design & Integration
+- Real-Time Applications
+- Database Design
+
+### Contact
+
+- Email: niloofar.valizadeh.dev@gmail.com
+- GitHub: [@niloofarvalizadeh](https://github.com/niloofarvalizadeh)
