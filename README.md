@@ -4,5 +4,5 @@ Full-Stack Developer building modern web applications.
 
 ### Contact
 
-- Email: niloofar.valizadeh.dev@gmail.com
+- Email: niloofarvalizadeh2@gmail.com
 - GitHub: [@niloofarvalizadeh](https://github.com/niloofarvalizadeh)
